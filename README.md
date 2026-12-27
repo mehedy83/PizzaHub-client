@@ -10,7 +10,8 @@ platform transactions.
 
 ## Live Links
 
-- **Live website:** _TODO — add live client URL after deployment_
+- **Live website:** https://pizzahub-mmhs.vercel.app
+- **Live server API:** https://pizzahub-server-c0er.onrender.com
 - **Client repository:** https://github.com/mehedy83/PizzaHub-client
 - **Server repository:** https://github.com/mehedy83/PizzaHub-server
 
